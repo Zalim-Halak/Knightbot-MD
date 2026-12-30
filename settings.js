@@ -4,8 +4,8 @@ const settings = {
   packname: 'Zalim halak',
   author: '‎',
   botName: "ZALIM HALAK",
-  botOwner: 'Zalim Halak, // Your name
-  ownerNumber: '93000000000', //Set your number here without + symbol, just add country code & number without any space
+  botOwner:'Zalim Halak', // Your name
+  ownerNumber: '9647869407396', //Set your number here without + symbol, just add country code & number without any space
   giphyApiKey: 'qnl7ssQChTdPjsKta2Ax2LMaGXz303tq',
   commandMode: "public",
   maxStoreMessages: 20, 
