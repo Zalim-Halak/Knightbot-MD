@@ -2,6 +2,7 @@
   "name": "knightbot",
   "version": "1.0.0",
   "description": "WhatsApp Bot",
+  "engines": { "node": "20.x" },
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
