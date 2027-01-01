@@ -74,6 +74,9 @@
     "ytdl-core": "^4.11.5"
   },
   "overrides": {
-    "jimp": "^1.6.0"
+  "jimp": "^1.6.0"
+    },
+      "resolutions": {
+    "pino": "^8.21.0"
+      }
   }
-}
